@@ -1,0 +1,57 @@
+🍠 小红书自动化系统 - GitHub 上传指南
+======================================
+
+你的 GitHub 用户名: 0yichen
+
+上传步骤（3分钟完成）:
+------------------------
+
+第一步：创建 GitHub 仓库
+1. 打开浏览器，访问：https://github.com/new
+2. 在 "Repository name" 填写：xiaohongshu-automation
+3. 在 "Description" 填写：小红书自动化运营系统
+4. 选择 "Public"（公开）
+5. ☐ 不要勾选 "Add a README file"
+6. 点击 "Create repository"
+
+第二步：复制仓库地址
+1. 创建成功后，页面会跳转到仓库页面
+2. 点击绿色的 "Code" 按钮
+3. 复制显示的地址（类似于）：
+   https://github.com/0yichen/xiaohongshu-automation.git
+
+第三步：运行上传脚本
+1. 找到本文件夹中的 "一键上传到GitHub.bat"
+2. 双击运行
+3. 按提示操作即可
+
+如果遇到问题：
+------------------------
+
+问题：要求输入密码怎么办？
+解决：GitHub 不再使用密码，需要使用 Token
+1. 打开 https://github.com/settings/tokens
+2. 点击 "Generate new token (classic)"
+3. Note 填写：xiaohongshu
+4. Expiration 选择：No expiration
+5. 勾选下面的 "repo" 权限
+6. 点击 "Generate token"
+7. 复制生成的 token（ghp_xxxxxxx）
+8. 把这个 token 粘贴到密码位置
+
+问题：上传失败怎么办？
+解决：
+1. 确认仓库已创建
+2. 确认仓库地址正确
+3. 确认 Token 有 repo 权限
+4. 检查网络连接
+
+上传成功后：
+------------------------
+1. 访问 https://github.com/0yichen/xiaohongshu-automation
+2. 点击 "Code" -> "Download ZIP" 下载
+3. 解压到本地即可使用
+
+联系作者：
+------------------------
+如果还有问题，请联系技术支持。
